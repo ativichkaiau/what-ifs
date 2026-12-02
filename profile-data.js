@@ -145,6 +145,7 @@ const PROFILE_NOTES = {
 };
 
 const PROFILE_ART = {
+  "Thanos": ["/art/cast/thanos.png", "https://github.com/CollectorDevTeam/assets/blob/master/data/images/ui_portraits/portraits/portrait_thanos.png"],
   "Thor": ["https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_1200%2Car_1%3A1%2Cf_auto%2Cq_auto%2Cg_auto/images/ImageExchange/mmsport/308/01jbafjvr0rzex2c396b.jpg", "https://bamsmackpow.com/thor-3-ragnarok-ending-post-credits-scenes-explained-how-it-sets-up-avengers-infinity-war-01j95115gfkj"],
   "Loki": ["https://imgix.bustle.com/uploads/image/2018/5/2/e23e01a3-54dd-4da2-ad3e-38016fb88f88-hiddleston-ragnarok.jpg?crop=faces&fit=crop&fm=jpg&h=900&w=1200", "https://www.elitedaily.com/p/how-long-is-tom-hiddlestons-avengers-contract-heres-what-we-found-8970761"],
   "Vision": ["https://media.gq.com.mx/photos/5be9d32aba170c6dedcfd100/master/w_1600%2Cc_limit/vision__7035.jpg", "https://www.gq.com.mx/entretenimiento/articulo/avengers-mas-fuertes-y-debiles"],
